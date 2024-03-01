@@ -7,14 +7,14 @@ This GitHub repository provides a preliminary standardized reporting format for 
 Access to the data reporting formats documentation and files are provided through this [GitHub](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format) repository. 
 
 ## Quickstart Guide
-  1. **Read** the [Project Wiki](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/wiki) and [Project Overview](/Project_Overview.md)
+  1. **Read** the [Project Wiki](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/wiki) and [Project Overview](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/wiki/Project-Overview)
   3. **Download** the latest version of the data reporting format and crosswalk tables:
      * [Groundwater Elevation Formats](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/raw/main/WordDocs/Proposed_GWE_Data_Format_Table_v2.0.0.docx)
      * [Groundwater Elevation Crosswalk](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/raw/main/WordDocs/GWE_XWalk_Table_v2.0.0.docx)
      * [Well Characteristics Formats](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/raw/main/WordDocs/Proposed_Well_Characteristics_Data_Format_Table_v2.0.0.docx)
      * [Well Characteristics Crosswalk](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/raw/main/WordDocs/Well_Characteristics_XWalk_Table_v2.0.0.docx)  
-  3. **Review** relevant terminology for the [Groundwater Elevation](/GWE_Terminology.md) and [Well Charactersitics](/Well_Characteristics_Terminology.md) data reporting formats
-  4. **Review** the [Change Log](/ChangeLog.md) to review any updates made to the data reporting formats and crosswalk table through time.
+  3. **Review** relevant terminology for the [Groundwater Elevation](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/wiki/Groundwater-Elevation-Terminology) and [Well Charactersitics](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/wiki/Well-Characteristics-Terminology) data reporting formats
+  4. **Review** the [Change Log](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/wiki/Change-Log) to review any updates made to the data reporting formats and crosswalk table through time.
 
 ## How to contribute
 Contributions to the data reporting formats can be made through the submission of a [GitHub issue](https://github.com/CADataReportingFormat/groundwater-elevation-data-reporting-format/issues) using one of the provided templates. Questions or contributions to the data reporting formats can also be made through email by sending an email to ab1755@water.ca.gov. Please set the subject line of any emails on this topic to the following: “Feedback on Groundwater Elevation and Well Characteristics Data Reporting Formats and Crosswalks”.
