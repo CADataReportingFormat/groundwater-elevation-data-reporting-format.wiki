@@ -1,6 +1,6 @@
 # Groundwater Elevation Reporting Format Terminology
 
-[Local Well Name](#local-well-name) | [State Well Number](#state-well-number) | [Site Code](#site-code) | [Relevant Program](#relevant-program) | [Permit Number](#permit-number) | [Local Permit Agency](#local-permit-agency) | [Measurement Date](#measurement-date) | [Measurement Time](#measurement-time) | [Reading at Reference Point (RRP)](#reading-at-reference-point-(rrp)) | [Reading at Water Surface (RWS)](#reading-at-water-surface-(rws)) | [Groundwater Elevation](#groundwater-elevation) | [Ground Surface to Water Surface (GS to WS)](#ground-surface-to-water-surface-(gs-to-ws)) | [Water Level Datum](#water-level-datum) | [No Measurement Code](#no-measurement-code) | [Measurement Quality Code](#measurement-quality-code) | [Measurement Method](#measurement-method) | [Measurement Accuracy](#measurement-accuracy) | [Collection Agency](#collection-agency) | [Reporting Agency](#reporting-agency) | [Water Level Comments](#water-level-comments) | 
+[Local Well Name](#local-well-name) | [State Well Number](#state-well-number) | [Site Code](#site-code) | [Relevant Program](#relevant-program) | [Permit Number](#permit-number) | [Local Permit Agency](#local-permit-agency) | [Measurement Date](#measurement-date) | [Measurement Time](#measurement-time) | [Reading at Reference Point (RRP)](#reading-at-reference-point) | [Reading at Water Surface (RWS)](#reading-at-water-surface) | [Groundwater Elevation](#groundwater-elevation) | [Ground Surface to Water Surface (GS to WS)](#ground-surface-to-water-surface) | [Water Level Datum](#water-level-datum) | [No Measurement Code](#no-measurement-code) | [Measurement Quality Code](#measurement-quality-code) | [Measurement Method](#measurement-method) | [Measurement Accuracy](#measurement-accuracy) | [Collection Agency](#collection-agency) | [Reporting Agency](#reporting-agency) | [Water Level Comments](#water-level-comments) | 
 
 ### Local Well Name
 |**Attribute Name**|Local Well Name|
@@ -58,14 +58,14 @@
 |**Required/Optional**|Optional; default is 12:00:00|
 |**Unit/Format**|hh:mm:ss (PST 24-hour)|
 
-### Reading at Reference Point (RRP)
+### Reading at Reference Point
 |**Attribute Name**|Reading at Reference Point (RRP)|
 |:----------------------------------------------------|:----------------------------------------------------|
 |**Definition**|Reading of the measurement device taken at the reference point of the well.|
 |**Required/Optional**|Required; unless a No Measurement Code is selected|
 |**Unit/Format**|feet below RP|
 
-### Reading at Water Surface (RWS)
+### Reading at Water Surface
 |**Attribute Name**|Reading at Water Surface (RWS)|
 |:----------------------------------------------------|:----------------------------------------------------|
 |**Definition**|Measurement of the watermark on a steel tape, equivalent, or electronic sounder after making the groundwater sounding; typically 0.00 for an electronic sounder.|
@@ -79,7 +79,7 @@
 |**Required/Optional**|Optional|
 |**Unit/Format**|feet; default in NAVD88|
 
-### Ground Surface to Water Surface (GS to WS)
+### Ground Surface to Water Surface
 |**Attribute Name**|Ground Surface to Water Surface (GS to WS)|
 |:----------------------------------------------------|:----------------------------------------------------|
 |**Definition**|Depth to water below ground surface.|
